@@ -24,7 +24,7 @@ Completed as part of the technical assessment for Inpress Plastics.
 
 1. Go to https://www.onlinegdb.com/online_c++_compiler
 2. Paste the code from one of the `.cpp` files
-3. Paste the puzzle input into the Input box at the bottom
+3. Paste the puzzle input into the Terminal at the bottom
 4. Click Run
 
 ### Locally with g++
